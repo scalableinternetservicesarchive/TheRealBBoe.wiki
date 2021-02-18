@@ -63,14 +63,14 @@ Request Body:
     "name": "Bryce"
 }
 ```
-Returns
+Returns (is_auth = true is password provided)
 ```
 {
     "id": 8,
-    "is_auth": false,
-    "username": "testy",
-    "name": null,
-    "password": null,
+    "is_auth": true,
+    "username": "BBoe",
+    "name": Bryce,
+    "password": password,
     "created_at": "2021-02-18T08:47:00.809Z",
     "updated_at": "2021-02-18T08:47:00.809Z"
 }
