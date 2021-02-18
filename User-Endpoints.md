@@ -75,3 +75,24 @@ Returns
     "updated_at": "2021-02-18T08:47:00.809Z"
 }
 ```
+
+Delete a user <br/>
+**DELETE** `localhost:3000/user/?id=3`<br/>
+Returns (if id exists)
+```
+{
+    "id": 3,
+    "is_auth": true,
+    "username": "Laboni",
+    "name": "Laboni",
+    "password": "password",
+    "created_at": "2021-02-18T08:18:25.872Z",
+    "updated_at": "2021-02-18T08:18:25.872Z"
+}
+```
+Returns (if id does not exist)
+```
+{
+    "status": 404
+}
+```
