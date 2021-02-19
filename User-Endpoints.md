@@ -63,7 +63,7 @@ Request Body:
     "name": "Bryce"
 }
 ```
-Returns (is_auth = true is password provided)
+Returns (is_auth = true if password provided)
 ```
 {
     "id": 8,
