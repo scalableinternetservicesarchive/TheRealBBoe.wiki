@@ -4,8 +4,8 @@ The following endpoints cover how to list, view, and create Users.
 `docker-compose run web rake db:seed`
 
 List users <br/>
-**GET** `localhost:3000/users/?room_id=1`<br/>
-Returns (room_id is optional. no room_id will return all users.) <br/>
+**GET** `localhost:3000/users`<br/>
+Returns (all users) <br/>
 ```
 [
     {
