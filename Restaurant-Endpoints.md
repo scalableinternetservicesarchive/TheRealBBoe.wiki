@@ -11,7 +11,15 @@ Returns (location_id is optional) <br/>
         "location_id": 2,
         "created_at": "2021-02-20T07:25:57.364Z",
         "updated_at": "2021-02-20T07:25:57.364Z",
-        "description": "good food"
+        "description": "good burgers"
+    },
+    {
+        "id": 4,
+        "name": "Burger King",
+        "location_id": 2,
+        "created_at": "2021-02-20T07:25:57.364Z",
+        "updated_at": "2021-02-20T07:25:57.364Z",
+        "description": "good burgers"
     }
 ]
 ```
