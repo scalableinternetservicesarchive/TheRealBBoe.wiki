@@ -1,4 +1,4 @@
-The following endpoints cover how to list, view, and create Users.
+The following endpoints cover how to list, view, create, and delete Users.
 
 **To populate your table with test users:** <br/>
 `docker-compose run web rake db:seed`
