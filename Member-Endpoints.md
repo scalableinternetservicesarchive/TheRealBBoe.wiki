@@ -1,4 +1,4 @@
-The following endpoints cover how to list, view, and create Members.
+The following endpoints cover how to list, view, create, and delete Members.
 
 **To populate your table with test members:** <br/>
 `docker-compose run web rake db:seed`
